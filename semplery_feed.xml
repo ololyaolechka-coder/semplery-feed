@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-29T03:07:55+03:00">
+<yml_catalog date="2026-11-30T03:22:27+03:00">
 <shop>
 <name>SEMPLERY</name>
 <company>SEMPLERY</company>
@@ -594,7 +594,7 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Красный</param>
 </offer>
-<offer id="4460" group_id="4461" available="true">
+<offer id="4460" group_id="4461" available="false">
 <url>https://semplery.ru/catalog/woman/4461.html?product_id=4460</url>
 <name>Платье Эва красное</name>
 <vendor>SEMPLERY</vendor>
