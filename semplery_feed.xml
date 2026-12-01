@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30T03:22:27+03:00">
+<yml_catalog date="2026-12-01T04:22:41+03:00">
 <shop>
 <name>SEMPLERY</name>
 <company>SEMPLERY</company>
@@ -48,33 +48,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/c42/og6vjko9d25z196y7ffbzrwknnlusyne.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/013/62f1fiwq79p21wqtvc5arngnre43cgu5.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/370/86ikthvya2o6t1432il5amwgdsbvkxgi.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/3a1/s2n9u6yphv1wygrysb6wneetbrhz1y88.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/7a5/qzrebo0ijd17drzobuejjcab9cljstr1.PNG</picture>
+<picture>https://semplery.ru/upload/iblock/554/tdhmm3wqmvqsbradvc10qbim55yfk04q.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/167/jcf73dku5wr28aayqes3dktfddjrri9o.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e00/40o31wlr4ybav6s4ielvci2hc8li2m7b.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/730/f0quw0ia8ijy6xcx6sx9j4ihuo6o784n.jpg</picture>
 <description><![CDATA[Платье макси из расшитой пайетками ткани, созданное для особых случаев.]]></description>
 <param name="Размер">One Size</param>
 <param name="Пол">Женский</param>
-</offer>
-<offer id="4581" group_id="4585" available="true">
-<url>https://semplery.ru/catalog/woman/4585.html?product_id=4581</url>
-<name>Платье «Дорогая» белое</name>
-<vendor>SEMPLERY</vendor>
-<vendorCode>NYDR1</vendorCode>
-<price>28600</price>
-<currencyId>RUB</currencyId>
-<categoryId>10</categoryId>
-<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/153/g171t8iun89pqlh0hw3ma1ot0ceimaea.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/355/r95whawiislo0bq91bwxorn0yq0oev2p.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/d28/5ifrr9hb1jxffg3o7u2q45gy0ztib1e5.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/ed8/kp7tte1bl1l6i3d2bs1uce8ho1dfd8cy.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/8e3/bl8cxgwkdjuq1he15g131gqcd42l612h.PNG</picture>
-<description><![CDATA[Платье макси из расшитой пайетками ткани, созданное для особых случаев.]]></description>
-<param name="Размер">One Size</param>
-<param name="Пол">Женский</param>
-<param name="Цвет">Белый</param>
 </offer>
 <offer id="4580" group_id="4584" available="true">
 <url>https://semplery.ru/catalog/woman/4584.html?product_id=4580</url>
@@ -85,14 +65,34 @@
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/10b/me2oktyjr0tw5dc33g0rd9u5dmwuhp8h.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/54f/59h09s4fb94a22g9ixh31ce6yc2lzxc6.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/6f4/mudybfqm2ascib6bzs4j2565rfwyvw50.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/1d5/hlz21chn3tcmdwuecp322k6fpgbuyof8.PNG</picture>
+<picture>https://semplery.ru/upload/iblock/b1b/16i803a421qgtugpgjpf2fukm3a0onzl.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e59/f1d778zaop6qd56whol5dyg010560ih7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/45c/p3szttmzt3qmnjnaxrj0aa2ssayeyuao.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/2e0/fu11kdu6401whpzesetplcbfm78zsxja.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/0e0/rn30sdh3o5t2jk98xioipbyeivfjvojs.jpg</picture>
 <description><![CDATA[Платье макси из расшитой пайетками ткани, созданное для особых случаев.]]></description>
 <param name="Размер">One Size</param>
 <param name="Пол">Женский</param>
 <param name="Цвет">Бежевый</param>
+</offer>
+<offer id="4581" group_id="4585" available="true">
+<url>https://semplery.ru/catalog/woman/4585.html?product_id=4581</url>
+<name>Платье «Дорогая» белое</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>NYDR1</vendorCode>
+<price>28600</price>
+<currencyId>RUB</currencyId>
+<categoryId>10</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/355/r95whawiislo0bq91bwxorn0yq0oev2p.PNG</picture>
+<picture>https://semplery.ru/upload/iblock/153/g171t8iun89pqlh0hw3ma1ot0ceimaea.PNG</picture>
+<picture>https://semplery.ru/upload/iblock/d28/5ifrr9hb1jxffg3o7u2q45gy0ztib1e5.PNG</picture>
+<picture>https://semplery.ru/upload/iblock/ed8/kp7tte1bl1l6i3d2bs1uce8ho1dfd8cy.PNG</picture>
+<picture>https://semplery.ru/upload/iblock/8e3/bl8cxgwkdjuq1he15g131gqcd42l612h.PNG</picture>
+<description><![CDATA[Платье макси из расшитой пайетками ткани, созданное для особых случаев.]]></description>
+<param name="Размер">One Size</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Белый</param>
 </offer>
 <offer id="4579" group_id="4583" available="true">
 <url>https://semplery.ru/catalog/woman/4583.html?product_id=4579</url>
@@ -103,10 +103,11 @@
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/6c6/1ho7ycbsv6vy18gw75rq659mqimz01n3.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/efe/l2hejfpcqy3duafohm01if0i4qzuy1q1.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/283/ev2fvfrerlul4iapvx7e14gpdz1z72xi.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/74e/p6qcv12x026j05ovmrrxv02d0bqkk3w2.PNG</picture>
+<picture>https://semplery.ru/upload/iblock/fe2/gi0sfhk37p7prqaqsau0r47xc19qliky.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e27/rmc6vl1h53mud3ilq0hla5n01ekye1kk.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/bd4/ga2i9k3pfciewijbvt31oeo67jrb75qv.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/d46/bc8iof1xk5z0da1ayfvxs94cighxsiiz.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a41/jgt92q7bghryi7d9y0chulgsoz81ev6a.jpg</picture>
 <description><![CDATA[Платье макси из расшитой пайетками ткани, созданное для особых случаев.]]></description>
 <param name="Размер">One Size</param>
 <param name="Пол">Женский</param>
@@ -2409,14 +2410,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/3ca/hsa5uulej8bfprcl3wdapyhep6mn8fbi.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/23d/k32ks0fb20si861aomcvuvqq0gtpjsib.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/924/kqmjfzkbbhzi6m0xr90i3l93gvivd1uq.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/f7b/vjosd24ut8g9bidgijkp1aag1yjmbas1.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/0a4/vv29l2bceckya1v205eg1isnwq35kklm.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/639/n0ttkv7hj6fqv719754lpaz0lnf23jmd.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/626/sm0gldn2y7hoofdxzth904phxbx7dz13.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/5a9/888k7i6a3eweyz8qssdcfb0vzdxhe83n.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/edd/lmklg360zns1fyzuyp27k4mxu477hiw3.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/452/rc8vfb03d048og8ed11c8awrox55rd6n.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/8cd/50ru7mvrpew28r9c68hus4zglyl4m1sf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/bf6/sj137jggcgkc1c8xr5ymv1yzt09hkjaf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/24f/bem7h0xidwc4ihuz3koo2wma80p86b0u.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/5b5/7ev3xfpijnwjh49gn3zthobnpeutsegq.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/603/uzuf7sx7t0wpmd9wqup2grzh2am721nt.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/c62/d79ybpp7r4hqg30ekbiwhisk5scg2d3e.jpg</picture>
 <description><![CDATA[Платье «Руж» - воплощение лаконичной женственности и продуманного кроя.]]></description>
 <param name="Размер" unit="INT">XS</param>
@@ -2432,14 +2432,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/3ca/hsa5uulej8bfprcl3wdapyhep6mn8fbi.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/23d/k32ks0fb20si861aomcvuvqq0gtpjsib.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/924/kqmjfzkbbhzi6m0xr90i3l93gvivd1uq.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/f7b/vjosd24ut8g9bidgijkp1aag1yjmbas1.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/0a4/vv29l2bceckya1v205eg1isnwq35kklm.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/639/n0ttkv7hj6fqv719754lpaz0lnf23jmd.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/626/sm0gldn2y7hoofdxzth904phxbx7dz13.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/5a9/888k7i6a3eweyz8qssdcfb0vzdxhe83n.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/edd/lmklg360zns1fyzuyp27k4mxu477hiw3.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/452/rc8vfb03d048og8ed11c8awrox55rd6n.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/8cd/50ru7mvrpew28r9c68hus4zglyl4m1sf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/bf6/sj137jggcgkc1c8xr5ymv1yzt09hkjaf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/24f/bem7h0xidwc4ihuz3koo2wma80p86b0u.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/5b5/7ev3xfpijnwjh49gn3zthobnpeutsegq.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/603/uzuf7sx7t0wpmd9wqup2grzh2am721nt.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/c62/d79ybpp7r4hqg30ekbiwhisk5scg2d3e.jpg</picture>
 <description><![CDATA[Платье «Руж» - воплощение лаконичной женственности и продуманного кроя.]]></description>
 <param name="Размер" unit="INT">S</param>
@@ -2455,14 +2454,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/3ca/hsa5uulej8bfprcl3wdapyhep6mn8fbi.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/23d/k32ks0fb20si861aomcvuvqq0gtpjsib.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/924/kqmjfzkbbhzi6m0xr90i3l93gvivd1uq.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/f7b/vjosd24ut8g9bidgijkp1aag1yjmbas1.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/0a4/vv29l2bceckya1v205eg1isnwq35kklm.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/639/n0ttkv7hj6fqv719754lpaz0lnf23jmd.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/626/sm0gldn2y7hoofdxzth904phxbx7dz13.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/5a9/888k7i6a3eweyz8qssdcfb0vzdxhe83n.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/edd/lmklg360zns1fyzuyp27k4mxu477hiw3.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/452/rc8vfb03d048og8ed11c8awrox55rd6n.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/8cd/50ru7mvrpew28r9c68hus4zglyl4m1sf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/bf6/sj137jggcgkc1c8xr5ymv1yzt09hkjaf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/24f/bem7h0xidwc4ihuz3koo2wma80p86b0u.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/5b5/7ev3xfpijnwjh49gn3zthobnpeutsegq.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/603/uzuf7sx7t0wpmd9wqup2grzh2am721nt.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/c62/d79ybpp7r4hqg30ekbiwhisk5scg2d3e.jpg</picture>
 <description><![CDATA[Платье «Руж» - воплощение лаконичной женственности и продуманного кроя.]]></description>
 <param name="Размер" unit="INT">M</param>
@@ -2478,14 +2476,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/3ca/hsa5uulej8bfprcl3wdapyhep6mn8fbi.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/23d/k32ks0fb20si861aomcvuvqq0gtpjsib.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/924/kqmjfzkbbhzi6m0xr90i3l93gvivd1uq.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/f7b/vjosd24ut8g9bidgijkp1aag1yjmbas1.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/0a4/vv29l2bceckya1v205eg1isnwq35kklm.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/639/n0ttkv7hj6fqv719754lpaz0lnf23jmd.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/626/sm0gldn2y7hoofdxzth904phxbx7dz13.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/5a9/888k7i6a3eweyz8qssdcfb0vzdxhe83n.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/edd/lmklg360zns1fyzuyp27k4mxu477hiw3.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/452/rc8vfb03d048og8ed11c8awrox55rd6n.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/8cd/50ru7mvrpew28r9c68hus4zglyl4m1sf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/bf6/sj137jggcgkc1c8xr5ymv1yzt09hkjaf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/24f/bem7h0xidwc4ihuz3koo2wma80p86b0u.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/5b5/7ev3xfpijnwjh49gn3zthobnpeutsegq.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/603/uzuf7sx7t0wpmd9wqup2grzh2am721nt.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/c62/d79ybpp7r4hqg30ekbiwhisk5scg2d3e.jpg</picture>
 <description><![CDATA[Платье «Руж» - воплощение лаконичной женственности и продуманного кроя.]]></description>
 <param name="Размер" unit="INT">L</param>
@@ -3217,6 +3214,90 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Бежевый</param>
 </offer>
+<offer id="4641" group_id="4643" available="true">
+<url>https://semplery.ru/catalog/woman/4643.html?product_id=4641</url>
+<name>Юбка Фея крестная бежевая</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>FAIRYSK22</vendorCode>
+<price>8600</price>
+<currencyId>RUB</currencyId>
+<categoryId>16</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/b1c/shmzm84rzbmhtxpce6kcmq37ikpc2xqx.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/42e/se3tc18tbz1x42caphpnka9lh52s92cq.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/f81/1vflo2u374edy21vh8vq1gga93tstr2s.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/49c/2lcqgh3hgbnn6wakwtww04nbyx45td4v.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/d82/2itv5fwrbhh02vr6km8ogveu2vgywb21.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/dda/njpfho7tb11atz0wg2ysww42wgxir4qp.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/087/d58xoa089fv1ri2f336avh06qygu864u.jpg</picture>
+<description><![CDATA[Эффектная прямая юбка-мини.]]></description>
+<param name="Размер" unit="INT">XS-S</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Бежевый</param>
+</offer>
+<offer id="4642" group_id="4643" available="true">
+<url>https://semplery.ru/catalog/woman/4643.html?product_id=4642</url>
+<name>Юбка Фея крестная бежевая</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>FAIRYSK22</vendorCode>
+<price>8600</price>
+<currencyId>RUB</currencyId>
+<categoryId>16</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/b1c/shmzm84rzbmhtxpce6kcmq37ikpc2xqx.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/42e/se3tc18tbz1x42caphpnka9lh52s92cq.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/f81/1vflo2u374edy21vh8vq1gga93tstr2s.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/49c/2lcqgh3hgbnn6wakwtww04nbyx45td4v.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/d82/2itv5fwrbhh02vr6km8ogveu2vgywb21.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/dda/njpfho7tb11atz0wg2ysww42wgxir4qp.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/087/d58xoa089fv1ri2f336avh06qygu864u.jpg</picture>
+<description><![CDATA[Эффектная прямая юбка-мини.]]></description>
+<param name="Размер" unit="INT">M-L</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Бежевый</param>
+</offer>
+<offer id="4638" group_id="4640" available="true">
+<url>https://semplery.ru/catalog/woman/4640.html?product_id=4638</url>
+<name>Бомбер Фея крестная бежевый</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>FAIRYBOM22</vendorCode>
+<price>16800</price>
+<currencyId>RUB</currencyId>
+<categoryId>12</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/f81/1vflo2u374edy21vh8vq1gga93tstr2s.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/42e/se3tc18tbz1x42caphpnka9lh52s92cq.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/096/r1eox044660n7vx3ivgj0vvsa9sr9og8.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/49c/2lcqgh3hgbnn6wakwtww04nbyx45td4v.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/d82/2itv5fwrbhh02vr6km8ogveu2vgywb21.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/169/gcsdqkxayy0bfydbxb9222c2qbupqpt6.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/d0a/ralljq36dkdf66kn01936a3epq4nkua9.jpg</picture>
+<description><![CDATA[Эффектный вечерний объемный бомбер на запах и лаконичной прямой юбки-мини.]]></description>
+<param name="Размер" unit="INT">XS-S</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Бежевый</param>
+</offer>
+<offer id="4639" group_id="4640" available="true">
+<url>https://semplery.ru/catalog/woman/4640.html?product_id=4639</url>
+<name>Бомбер Фея крестная бежевый</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>FAIRYBOM22</vendorCode>
+<price>16800</price>
+<currencyId>RUB</currencyId>
+<categoryId>12</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/f81/1vflo2u374edy21vh8vq1gga93tstr2s.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/42e/se3tc18tbz1x42caphpnka9lh52s92cq.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/096/r1eox044660n7vx3ivgj0vvsa9sr9og8.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/49c/2lcqgh3hgbnn6wakwtww04nbyx45td4v.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/d82/2itv5fwrbhh02vr6km8ogveu2vgywb21.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/169/gcsdqkxayy0bfydbxb9222c2qbupqpt6.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/d0a/ralljq36dkdf66kn01936a3epq4nkua9.jpg</picture>
+<description><![CDATA[Эффектный вечерний объемный бомбер на запах и лаконичной прямой юбки-мини.]]></description>
+<param name="Размер" unit="INT">M-L</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Бежевый</param>
+</offer>
 <offer id="4631" group_id="4633" available="true">
 <url>https://semplery.ru/catalog/woman/4633.html?product_id=4631</url>
 <name>Юбка Фея крестная розовая</name>
@@ -3632,13 +3713,15 @@
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/407/swemzwovmkl0mr9ypheftwbrw39hszla.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/e3a/vdr1o66jmiy9k3nr4ky2tcqcljmlfjc6.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/ed6/epuftvwbejcgb1s88haayc7238s7px2h.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/76e/bxjnkoa3a3el8aebqehdz4dlg0nj8men.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/c62/nw7b0cz9ebw37deev142fvxt11jbrdtn.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/b31/obyr1bzgsss13ggby2q49rctch3zen6z.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/643/en3ao73u9cmacheky13enuky23htusih.JPG</picture>
+<picture>https://semplery.ru/upload/iblock/714/6x5pr36ps5x7w89sv0wmqrcklrevj4fm.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ac8/7j9cgarlys6lh8ljn7d843dldyq8nqjx.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/5c5/od89rsq7pm24xlklzf0jboof742qtpg3.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/580/ec1d22jt0nadbwmpfc9r2w5770i1nk7u.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/59a/mjvd2bel7a0nzbmgwzt8ppyd886zaozn.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/665/pfr23rpkg1f8ld25bx7f05anhwhx1cec.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/3f2/yv19wcsvisg0l343mxzcscvq75c5r69u.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/006/7wv8tq843n96etrnk5uph3bicgm6nlw0.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/62a/ndzzbxz8fdpkqavjdio35simy3lg6err.jpg</picture>
 <description><![CDATA[Фактурный костюм-двойка из приталенного жакета и прямых брюк палаццо.]]></description>
 <param name="Размер" unit="INT">XS-S</param>
 <param name="Пол">Женский</param>
@@ -3653,13 +3736,15 @@
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/407/swemzwovmkl0mr9ypheftwbrw39hszla.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/e3a/vdr1o66jmiy9k3nr4ky2tcqcljmlfjc6.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/ed6/epuftvwbejcgb1s88haayc7238s7px2h.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/76e/bxjnkoa3a3el8aebqehdz4dlg0nj8men.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/c62/nw7b0cz9ebw37deev142fvxt11jbrdtn.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/b31/obyr1bzgsss13ggby2q49rctch3zen6z.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/643/en3ao73u9cmacheky13enuky23htusih.JPG</picture>
+<picture>https://semplery.ru/upload/iblock/714/6x5pr36ps5x7w89sv0wmqrcklrevj4fm.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ac8/7j9cgarlys6lh8ljn7d843dldyq8nqjx.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/5c5/od89rsq7pm24xlklzf0jboof742qtpg3.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/580/ec1d22jt0nadbwmpfc9r2w5770i1nk7u.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/59a/mjvd2bel7a0nzbmgwzt8ppyd886zaozn.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/665/pfr23rpkg1f8ld25bx7f05anhwhx1cec.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/3f2/yv19wcsvisg0l343mxzcscvq75c5r69u.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/006/7wv8tq843n96etrnk5uph3bicgm6nlw0.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/62a/ndzzbxz8fdpkqavjdio35simy3lg6err.jpg</picture>
 <description><![CDATA[Фактурный костюм-двойка из приталенного жакета и прямых брюк палаццо.]]></description>
 <param name="Размер" unit="INT">M-L</param>
 <param name="Пол">Женский</param>
@@ -3674,8 +3759,14 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/4be/suxbt2pkoez70hfmb86jw0byr4b2a760.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/df9/m1njr5prmbu36kylmpful4zhpq8p0ht8.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/7a3/uwe06zsbkjmpuzhd9ohpwjtrxvn68ves.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/195/ydqw977akhr3xvahhs1uky45ugjy4hnt.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c13/4h9uu2obws24p7hsj28rcktba1dlvcu4.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a05/ynkroqxln223wbj4ogpgcp4w94word20.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/014/zp3lozsglluu4q3x65ep9vvfkd4uj3ko.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a5a/j1anh4yx96z44b9yipq959ts1k30f9m7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e3e/jlv2vx2pfs1osd9o5mo1xx6kzyzcsj16.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ac3/hagjm784hjjafrz18pn7odq5yl051oi8.jpg</picture>
 <description><![CDATA[Прямая юбка длины мини - универсальная основа гардероба. Модель на молнии сзади.]]></description>
 <param name="Размер" unit="INT">XS</param>
 <param name="Пол">Женский</param>
@@ -3690,8 +3781,14 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/4be/suxbt2pkoez70hfmb86jw0byr4b2a760.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/df9/m1njr5prmbu36kylmpful4zhpq8p0ht8.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/7a3/uwe06zsbkjmpuzhd9ohpwjtrxvn68ves.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/195/ydqw977akhr3xvahhs1uky45ugjy4hnt.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c13/4h9uu2obws24p7hsj28rcktba1dlvcu4.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a05/ynkroqxln223wbj4ogpgcp4w94word20.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/014/zp3lozsglluu4q3x65ep9vvfkd4uj3ko.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a5a/j1anh4yx96z44b9yipq959ts1k30f9m7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e3e/jlv2vx2pfs1osd9o5mo1xx6kzyzcsj16.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ac3/hagjm784hjjafrz18pn7odq5yl051oi8.jpg</picture>
 <description><![CDATA[Прямая юбка длины мини - универсальная основа гардероба. Модель на молнии сзади.]]></description>
 <param name="Размер" unit="INT">S</param>
 <param name="Пол">Женский</param>
@@ -3706,8 +3803,14 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/4be/suxbt2pkoez70hfmb86jw0byr4b2a760.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/df9/m1njr5prmbu36kylmpful4zhpq8p0ht8.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/7a3/uwe06zsbkjmpuzhd9ohpwjtrxvn68ves.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/195/ydqw977akhr3xvahhs1uky45ugjy4hnt.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c13/4h9uu2obws24p7hsj28rcktba1dlvcu4.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a05/ynkroqxln223wbj4ogpgcp4w94word20.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/014/zp3lozsglluu4q3x65ep9vvfkd4uj3ko.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a5a/j1anh4yx96z44b9yipq959ts1k30f9m7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e3e/jlv2vx2pfs1osd9o5mo1xx6kzyzcsj16.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ac3/hagjm784hjjafrz18pn7odq5yl051oi8.jpg</picture>
 <description><![CDATA[Прямая юбка длины мини - универсальная основа гардероба. Модель на молнии сзади.]]></description>
 <param name="Размер" unit="INT">M</param>
 <param name="Пол">Женский</param>
@@ -3722,8 +3825,14 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/4be/suxbt2pkoez70hfmb86jw0byr4b2a760.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/df9/m1njr5prmbu36kylmpful4zhpq8p0ht8.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/7a3/uwe06zsbkjmpuzhd9ohpwjtrxvn68ves.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/195/ydqw977akhr3xvahhs1uky45ugjy4hnt.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c13/4h9uu2obws24p7hsj28rcktba1dlvcu4.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a05/ynkroqxln223wbj4ogpgcp4w94word20.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/014/zp3lozsglluu4q3x65ep9vvfkd4uj3ko.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a5a/j1anh4yx96z44b9yipq959ts1k30f9m7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e3e/jlv2vx2pfs1osd9o5mo1xx6kzyzcsj16.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ac3/hagjm784hjjafrz18pn7odq5yl051oi8.jpg</picture>
 <description><![CDATA[Прямая юбка длины мини - универсальная основа гардероба. Модель на молнии сзади.]]></description>
 <param name="Размер" unit="INT">L</param>
 <param name="Пол">Женский</param>
@@ -3738,9 +3847,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>15</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/ea7/al8ycmdw3dr4w4yb2f1jqcsvlxavr2d6.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/a5b/7vijm1j8v9tbla3fibq8itu0d0imhbx2.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/e08/dgc958zh16sfaklierdpadaitos4bjbv.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a4c/ackk3rwvok8je1gp3polhr3b1xoh028o.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1ce/ojcoe2j1g2enwsllu1tjd8kducmjxspj.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/584/kaigd3d7m6znafim2y1czelq5bjh5sh0.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/cd7/bc56c5o1xbsh2l1osoe8y4k8a2ixosco.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/297/f5n92q4myghaievrkwp0934wrl5zecw5.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/60a/d3ppvvw2o3tg6f4o5x45cb1zkvk9gfnz.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/535/yk3ynbtqxy480cii30ydjhh6xi32jsxq.jpg</picture>
 <description><![CDATA[Брюки палаццо с расслабленным силуэтом и мягкой драпировкой ткани.]]></description>
 <param name="Размер" unit="INT">XS-S</param>
 <param name="Пол">Женский</param>
@@ -3755,9 +3868,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>15</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/ea7/al8ycmdw3dr4w4yb2f1jqcsvlxavr2d6.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/a5b/7vijm1j8v9tbla3fibq8itu0d0imhbx2.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/e08/dgc958zh16sfaklierdpadaitos4bjbv.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a4c/ackk3rwvok8je1gp3polhr3b1xoh028o.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1ce/ojcoe2j1g2enwsllu1tjd8kducmjxspj.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/584/kaigd3d7m6znafim2y1czelq5bjh5sh0.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/cd7/bc56c5o1xbsh2l1osoe8y4k8a2ixosco.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/297/f5n92q4myghaievrkwp0934wrl5zecw5.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/60a/d3ppvvw2o3tg6f4o5x45cb1zkvk9gfnz.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/535/yk3ynbtqxy480cii30ydjhh6xi32jsxq.jpg</picture>
 <description><![CDATA[Брюки палаццо с расслабленным силуэтом и мягкой драпировкой ткани.]]></description>
 <param name="Размер" unit="INT">M-L</param>
 <param name="Пол">Женский</param>
@@ -3772,9 +3889,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>15</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/ea7/al8ycmdw3dr4w4yb2f1jqcsvlxavr2d6.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/a5b/7vijm1j8v9tbla3fibq8itu0d0imhbx2.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/e08/dgc958zh16sfaklierdpadaitos4bjbv.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a4c/ackk3rwvok8je1gp3polhr3b1xoh028o.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1ce/ojcoe2j1g2enwsllu1tjd8kducmjxspj.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/584/kaigd3d7m6znafim2y1czelq5bjh5sh0.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/cd7/bc56c5o1xbsh2l1osoe8y4k8a2ixosco.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/297/f5n92q4myghaievrkwp0934wrl5zecw5.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/60a/d3ppvvw2o3tg6f4o5x45cb1zkvk9gfnz.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/535/yk3ynbtqxy480cii30ydjhh6xi32jsxq.jpg</picture>
 <description><![CDATA[Брюки палаццо с расслабленным силуэтом и мягкой драпировкой ткани.]]></description>
 <param name="Размер" unit="INT">XL</param>
 <param name="Пол">Женский</param>
@@ -3789,10 +3910,14 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/7be/sjbwa2xzay0gmjkr2gtlt35cprak4stg.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/4c7/8ks2jjz8emqlucc9xn5uqo8rvtj6wi8b.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/6e0/nz5onnfv05ikyzqwxritz2towydkxdcl.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/392/wwuipzp7ks3d03v8y0j8138po3zfdul7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ddf/95ybh5r7wvc37j7t2klkqpiqr86w2ged.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/627/sswn1pkxwopzk26c3qls3e8n3ord9l4f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/778/6nzru7zolb8zimlysc17ralz8xq62vun.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1ae/ao93dc0zjp1qfid8nlg0vo4n47b763if.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/91a/rzzznyux65u2cokn3vey1087eo9z3ucb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/b7f/1mty8r9bpaph1tajnkcrssogckoipf3c.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/64c/gmixfhho329ucckx0qek38e6rhqydra6.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/edc/k7ef1ds7t5usele0su91nksha3p23qv9.jpg</picture>
 <description><![CDATA[Лаконичная юбка длины миди - универсальная основа гардероба. Модель на молнии сзади.]]></description>
 <param name="Размер" unit="INT">XS</param>
 <param name="Пол">Женский</param>
@@ -3807,10 +3932,14 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/7be/sjbwa2xzay0gmjkr2gtlt35cprak4stg.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/4c7/8ks2jjz8emqlucc9xn5uqo8rvtj6wi8b.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/6e0/nz5onnfv05ikyzqwxritz2towydkxdcl.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/392/wwuipzp7ks3d03v8y0j8138po3zfdul7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ddf/95ybh5r7wvc37j7t2klkqpiqr86w2ged.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/627/sswn1pkxwopzk26c3qls3e8n3ord9l4f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/778/6nzru7zolb8zimlysc17ralz8xq62vun.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1ae/ao93dc0zjp1qfid8nlg0vo4n47b763if.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/91a/rzzznyux65u2cokn3vey1087eo9z3ucb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/b7f/1mty8r9bpaph1tajnkcrssogckoipf3c.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/64c/gmixfhho329ucckx0qek38e6rhqydra6.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/edc/k7ef1ds7t5usele0su91nksha3p23qv9.jpg</picture>
 <description><![CDATA[Лаконичная юбка длины миди - универсальная основа гардероба. Модель на молнии сзади.]]></description>
 <param name="Размер" unit="INT">S</param>
 <param name="Пол">Женский</param>
@@ -3825,10 +3954,14 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/7be/sjbwa2xzay0gmjkr2gtlt35cprak4stg.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/4c7/8ks2jjz8emqlucc9xn5uqo8rvtj6wi8b.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/6e0/nz5onnfv05ikyzqwxritz2towydkxdcl.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/392/wwuipzp7ks3d03v8y0j8138po3zfdul7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ddf/95ybh5r7wvc37j7t2klkqpiqr86w2ged.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/627/sswn1pkxwopzk26c3qls3e8n3ord9l4f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/778/6nzru7zolb8zimlysc17ralz8xq62vun.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1ae/ao93dc0zjp1qfid8nlg0vo4n47b763if.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/91a/rzzznyux65u2cokn3vey1087eo9z3ucb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/b7f/1mty8r9bpaph1tajnkcrssogckoipf3c.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/64c/gmixfhho329ucckx0qek38e6rhqydra6.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/edc/k7ef1ds7t5usele0su91nksha3p23qv9.jpg</picture>
 <description><![CDATA[Лаконичная юбка длины миди - универсальная основа гардероба. Модель на молнии сзади.]]></description>
 <param name="Размер" unit="INT">M</param>
 <param name="Пол">Женский</param>
@@ -3843,10 +3976,14 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/7be/sjbwa2xzay0gmjkr2gtlt35cprak4stg.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/4c7/8ks2jjz8emqlucc9xn5uqo8rvtj6wi8b.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/6e0/nz5onnfv05ikyzqwxritz2towydkxdcl.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/392/wwuipzp7ks3d03v8y0j8138po3zfdul7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ddf/95ybh5r7wvc37j7t2klkqpiqr86w2ged.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/627/sswn1pkxwopzk26c3qls3e8n3ord9l4f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/778/6nzru7zolb8zimlysc17ralz8xq62vun.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1ae/ao93dc0zjp1qfid8nlg0vo4n47b763if.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/91a/rzzznyux65u2cokn3vey1087eo9z3ucb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/b7f/1mty8r9bpaph1tajnkcrssogckoipf3c.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/64c/gmixfhho329ucckx0qek38e6rhqydra6.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/edc/k7ef1ds7t5usele0su91nksha3p23qv9.jpg</picture>
 <description><![CDATA[Лаконичная юбка длины миди - универсальная основа гардероба. Модель на молнии сзади.]]></description>
 <param name="Размер" unit="INT">L</param>
 <param name="Пол">Женский</param>
@@ -3861,12 +3998,15 @@
 <currencyId>RUB</currencyId>
 <categoryId>12</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/cc5/2ikob66coiqw5kmtdzdp787iqaej9gtf.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/9c5/g9jncbityfbhhz22vsxfkzu11398uhh7.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/3e7/32fwc6rd7rwdrnwj2j31oz3ypkn8nq36.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/a5b/7vijm1j8v9tbla3fibq8itu0d0imhbx2.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/2a0/0uk2hxwmy283p7gfou46kx68icw3czij.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/da0/lb3m0i332gfqao5kagun1v8ic1lhxllr.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/245/ncwssicg3g4tn46jppezshmfzb1s1q3o.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/b7f/1mty8r9bpaph1tajnkcrssogckoipf3c.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/f34/ozmqfej8kr2xktdkk5eshn47ryly86pf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/490/2xczna47k6hv3fqapgv0n5246ycsvtt4.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ae6/krqgd2j0yz0sv4fh1ljmbt7yx3hm335p.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c7b/t5e0ldsiey0ab6u5d4w7cjiwhjco9k0w.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/627/sswn1pkxwopzk26c3qls3e8n3ord9l4f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/556/lhk5o8icdsk7vlcxet7nbj0c04u4a1k2.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/063/w6gqbjm3mkr4oat0b41lkvnfe92b86rq.jpg</picture>
 <description><![CDATA[Приталенный жакет с акцентом на линию талии.]]></description>
 <param name="Размер" unit="INT">XS-S</param>
 <param name="Пол">Женский</param>
@@ -3881,12 +4021,15 @@
 <currencyId>RUB</currencyId>
 <categoryId>12</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/cc5/2ikob66coiqw5kmtdzdp787iqaej9gtf.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/9c5/g9jncbityfbhhz22vsxfkzu11398uhh7.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/3e7/32fwc6rd7rwdrnwj2j31oz3ypkn8nq36.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/a5b/7vijm1j8v9tbla3fibq8itu0d0imhbx2.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/2a0/0uk2hxwmy283p7gfou46kx68icw3czij.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/da0/lb3m0i332gfqao5kagun1v8ic1lhxllr.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/245/ncwssicg3g4tn46jppezshmfzb1s1q3o.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/b7f/1mty8r9bpaph1tajnkcrssogckoipf3c.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/f34/ozmqfej8kr2xktdkk5eshn47ryly86pf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/490/2xczna47k6hv3fqapgv0n5246ycsvtt4.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ae6/krqgd2j0yz0sv4fh1ljmbt7yx3hm335p.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c7b/t5e0ldsiey0ab6u5d4w7cjiwhjco9k0w.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/627/sswn1pkxwopzk26c3qls3e8n3ord9l4f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/556/lhk5o8icdsk7vlcxet7nbj0c04u4a1k2.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/063/w6gqbjm3mkr4oat0b41lkvnfe92b86rq.jpg</picture>
 <description><![CDATA[Приталенный жакет с акцентом на линию талии.]]></description>
 <param name="Размер" unit="INT">M-L</param>
 <param name="Пол">Женский</param>
@@ -3901,12 +4044,15 @@
 <currencyId>RUB</currencyId>
 <categoryId>12</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/cc5/2ikob66coiqw5kmtdzdp787iqaej9gtf.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/9c5/g9jncbityfbhhz22vsxfkzu11398uhh7.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/3e7/32fwc6rd7rwdrnwj2j31oz3ypkn8nq36.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/a5b/7vijm1j8v9tbla3fibq8itu0d0imhbx2.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/2a0/0uk2hxwmy283p7gfou46kx68icw3czij.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/da0/lb3m0i332gfqao5kagun1v8ic1lhxllr.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/245/ncwssicg3g4tn46jppezshmfzb1s1q3o.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/b7f/1mty8r9bpaph1tajnkcrssogckoipf3c.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/f34/ozmqfej8kr2xktdkk5eshn47ryly86pf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/490/2xczna47k6hv3fqapgv0n5246ycsvtt4.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ae6/krqgd2j0yz0sv4fh1ljmbt7yx3hm335p.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c7b/t5e0ldsiey0ab6u5d4w7cjiwhjco9k0w.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/627/sswn1pkxwopzk26c3qls3e8n3ord9l4f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/556/lhk5o8icdsk7vlcxet7nbj0c04u4a1k2.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/063/w6gqbjm3mkr4oat0b41lkvnfe92b86rq.jpg</picture>
 <description><![CDATA[Приталенный жакет с акцентом на линию талии.]]></description>
 <param name="Размер" unit="INT">XL</param>
 <param name="Пол">Женский</param>
@@ -3921,11 +4067,16 @@
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/480/nvywujsvtyjt9u1ga1z71trj3tts8o8b.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/242/z2zimsuc6f6tec93efr26m5ymvw9xuq2.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/9e1/4202yu3kehbxfrbnkbp22jsk7qtkk15a.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/5ce/17fzxzjbdgazc769q6lj14vfbhymy5tp.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/70d/xz985tvd8h3sc794wdwtaxnp2xqbxb40.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/85c/p1txu2ntmlbxkxt5zv0tsabz99am68ug.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/5ac/hvsnhyrk5w15lvhwwt1nmy7s5as34bh4.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/f77/sseg34ox158gwcjq1a5ca4nxsal0s3kb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/3e4/091py1o2qbi71o1as17msau6dnglp95n.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/2b4/omw67xg7bdhlay3aau08kgejd9d4l5ki.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/d8e/jmypxtty69jutillbk2n96nzjs9uymug.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/bcd/a7c3vy9v35aavgo2lvjtlzxypseyl3mm.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/3e8/xgexl0olm2o7k7sgan6vj1bszq4xquet.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/dad/59tpo8epv998wlkal731mah6ed008dl1.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/22d/9ue0r9h54kq531xvkq8p2l896swehyvb.jpg</picture>
 <description><![CDATA[Костюм-тройка: удлиненный пиджак-пальто, топ-жилет халтер и брюки оверсайз.]]></description>
 <param name="Размер">One Size</param>
 <param name="Пол">Женский</param>
@@ -4003,11 +4154,16 @@
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/339/ehqg0o24p7cenb9e7je1pgz8x9wkpcin.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/39a/qjkyp8bolrvmq9szg436tlkbv9v9i1o2.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/599/cuqgnw9wrll91zda5lxvshi89jrxyviz.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/2f4/skfjwdzwm0qe4fk9zrnz6enppjilar5e.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/5af/xlb6i7326r81gle1uazov95ttklhqpcf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/162/04h67e5ep019grbu3w5sje0v3wnx91hf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/9c6/bffwhq5n82fdpuafb678jkiddi1vm833.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e68/dr0ci2ilo57t8zppom4ggosk1tjvv4gb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/729/mmkibzqe1ewwtk67rnwdbe8bx9cd9kex.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/d5f/mk49h0o993spbkn5f1xu37b7hc8tf9ys.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/6cb/ksh95osi3xvw8cu7ixo0o4nfz9xkzoyc.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/fc6/zpohs4xlltzabl0ee0ki7rrwipljnvm5.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/9bf/ksahxym53ehjybh6ku3qtalzqptflaow.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/f53/2rbcaolat0fnb7ymgybh3f08s0vkbbs1.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/021/q5d3m5jl5p4v5gdlphojco15yq46632u.jpg</picture>
 <description><![CDATA[Костюм из жаккардовой вискозы.]]></description>
 <param name="Размер" unit="INT">XS-S</param>
 <param name="Пол">Женский</param>
@@ -4022,11 +4178,16 @@
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/339/ehqg0o24p7cenb9e7je1pgz8x9wkpcin.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/39a/qjkyp8bolrvmq9szg436tlkbv9v9i1o2.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/599/cuqgnw9wrll91zda5lxvshi89jrxyviz.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/2f4/skfjwdzwm0qe4fk9zrnz6enppjilar5e.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/5af/xlb6i7326r81gle1uazov95ttklhqpcf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/162/04h67e5ep019grbu3w5sje0v3wnx91hf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/9c6/bffwhq5n82fdpuafb678jkiddi1vm833.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e68/dr0ci2ilo57t8zppom4ggosk1tjvv4gb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/729/mmkibzqe1ewwtk67rnwdbe8bx9cd9kex.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/d5f/mk49h0o993spbkn5f1xu37b7hc8tf9ys.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/6cb/ksh95osi3xvw8cu7ixo0o4nfz9xkzoyc.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/fc6/zpohs4xlltzabl0ee0ki7rrwipljnvm5.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/9bf/ksahxym53ehjybh6ku3qtalzqptflaow.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/f53/2rbcaolat0fnb7ymgybh3f08s0vkbbs1.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/021/q5d3m5jl5p4v5gdlphojco15yq46632u.jpg</picture>
 <description><![CDATA[Костюм из жаккардовой вискозы.]]></description>
 <param name="Размер" unit="INT">M-L</param>
 <param name="Пол">Женский</param>
@@ -4085,14 +4246,16 @@
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/377/tj7fp2k948b7w2906g0yozgtz9qi4u30.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/39b/rgbsofnhq63sczkob3bzazbr3rbed1se.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/f26/r5mqs04r6m7ctie9nf1g4ejrziu1ms5o.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/3f9/3fli86pkgttxmde9imcigmg0xb72e22c.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/13c/we9mtq95x0zhhy73ipn3utzyk0rw00qc.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/776/rwymd4ymv8y3i5ifev70v54at0v6naq8.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/6e9/wj28nw6a0y0ec5wwppjpbf9j5p9a2p6i.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/703/8u1dclf3c57xdbfrtuy5xtt2333rv0ut.PNG</picture>
+<picture>https://semplery.ru/upload/iblock/a69/s4vkrdggmz1o1web9qkt4lvnzg33p54m.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/39c/ir5ae47eozk1tiyy4bym9wt2qelp5yfk.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/88b/n2nrorygagq01eavxal3fa72laf1c21m.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/4a2/087kydro8bh7pje25y523ob3g0fhbbz0.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/2e6/0q893jz3xhczlxhvwacnv25qjlsqf0x7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/0e3/0hfi558nwbx0a2m1nq4erjzq58mitsrw.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c95/ou5eg2p53d67h64jbfhwow2geu02u66a.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c14/mupijm9c2m0tr02vr6zq0vcamvj8jg1f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e91/76a5mdz47vnh222vigwa7jz45gn5eqq4.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/546/ffuc2nk1v1xuezjoin7i9q232livk2vs.jpg</picture>
 <description><![CDATA[Костюм из жаккардовой вискозы.]]></description>
 <param name="Размер" unit="INT">XS-S</param>
 <param name="Пол">Женский</param>
@@ -4107,14 +4270,16 @@
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/377/tj7fp2k948b7w2906g0yozgtz9qi4u30.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/39b/rgbsofnhq63sczkob3bzazbr3rbed1se.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/f26/r5mqs04r6m7ctie9nf1g4ejrziu1ms5o.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/3f9/3fli86pkgttxmde9imcigmg0xb72e22c.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/13c/we9mtq95x0zhhy73ipn3utzyk0rw00qc.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/776/rwymd4ymv8y3i5ifev70v54at0v6naq8.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/6e9/wj28nw6a0y0ec5wwppjpbf9j5p9a2p6i.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/703/8u1dclf3c57xdbfrtuy5xtt2333rv0ut.PNG</picture>
+<picture>https://semplery.ru/upload/iblock/a69/s4vkrdggmz1o1web9qkt4lvnzg33p54m.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/39c/ir5ae47eozk1tiyy4bym9wt2qelp5yfk.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/88b/n2nrorygagq01eavxal3fa72laf1c21m.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/4a2/087kydro8bh7pje25y523ob3g0fhbbz0.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/2e6/0q893jz3xhczlxhvwacnv25qjlsqf0x7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/0e3/0hfi558nwbx0a2m1nq4erjzq58mitsrw.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c95/ou5eg2p53d67h64jbfhwow2geu02u66a.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c14/mupijm9c2m0tr02vr6zq0vcamvj8jg1f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e91/76a5mdz47vnh222vigwa7jz45gn5eqq4.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/546/ffuc2nk1v1xuezjoin7i9q232livk2vs.jpg</picture>
 <description><![CDATA[Костюм из жаккардовой вискозы.]]></description>
 <param name="Размер" unit="INT">M-L</param>
 <param name="Пол">Женский</param>
@@ -10646,6 +10811,26 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Черный</param>
 </offer>
+<offer id="4644" group_id="4645" available="true">
+<url>https://semplery.ru/catalog/woman/4645.html?product_id=4644</url>
+<name>Лонгслив Вероника молочный</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>VERONIKA2</vendorCode>
+<price>9900</price>
+<currencyId>RUB</currencyId>
+<categoryId>14</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/7ac/8770ntcoiq26k6d1l983p7wgmd3o1tag.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/0dc/5uu1zx5se8dy4araq3ox20m9ohuyhrbq.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e9c/z77jdpmb6drlqrcvyfjn0iscs0jkjwyh.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e40/m9dhb46ogxln0wgktax3200j730suugw.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e30/j6g3ffuvu27rnpaih02wvg0rzb9uz02o.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1f9/bbe993mhz3zaqeudtdndx41d3tyec3rj.jpg</picture>
+<description><![CDATA[Мягкий и уютный базовый лонгслив для комфортных повседневных образов.]]></description>
+<param name="Размер">One Size</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Молочный</param>
+</offer>
 <offer id="4623" group_id="4624" available="true">
 <url>https://semplery.ru/catalog/woman/4624.html?product_id=4623</url>
 <name>Лонгслив Вероника красный</name>
@@ -10690,6 +10875,49 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Серый</param>
 </offer>
+<offer id="4636" group_id="4637" available="true">
+<url>https://semplery.ru/catalog/woman/4637.html?product_id=4636</url>
+<name>Кардиган Сандра с шарфом терракотовый меланж</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>SANDRA33</vendorCode>
+<price>16900</price>
+<currencyId>RUB</currencyId>
+<categoryId>12</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/e05/u2buk9vtf6ce24jwmxh61d2n0i1qh287.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/cad/qa75e2mkhd7vnt2eoscnjokv29031scb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ced/rldd6v4dyws167cz0ri90takvfmr31ul.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ed3/qi123fo75w7l2nns2bhlxynf7qrd9xpg.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/70f/gygcml2yxs8vr0vkuwf1gkgp5cfyg00w.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c2f/jda26351xld9slvy05tmk3wtoxw4mlu9.jpg</picture>
+<description><![CDATA[Уютный кардиган крупной вязки свободного кроя в комплекте со съемным шарфом в тон.]]></description>
+<param name="Размер">One Size</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Коричневый</param>
+</offer>
+<offer id="4614" group_id="4615" available="true">
+<url>https://semplery.ru/catalog/woman/4615.html?product_id=4614</url>
+<name>Свитер Миранда с платком шоколадный меланж</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>MIRANDA35</vendorCode>
+<price>15600</price>
+<currencyId>RUB</currencyId>
+<categoryId>14</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/e60/jej31rbykrsdumqrfl5bslkw86buh22y.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/f8d/v23wi4ymk1ndq58cdvtj65qjxuotrsgv.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/232/zd6gx95hh7phkn5s1ni2hoqu4kds7yqo.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/474/c5r71vcbqei24kuw22ol0fciofuo5e4h.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/18b/aru5x71f8gs8kkxj5tzpjcr5sog90too.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/49e/umowh61wtppym8q19068e39o8n9n5yee.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/cf9/1sdyy8s0rhrnk1x8zr3wv0ygmpsyn5jf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/2dd/ma8dfhzttez3p8qxbsxhsujvdi11t8s5.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e6e/fwlm21xbti36pr7nskco9iew2yeg4eh2.jpg</picture>
+<description><![CDATA[Уютный вязаный свитер прямого свободного кроя в комплекте с объемным платком.]]></description>
+<param name="Размер">One Size</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Коричневый</param>
+</offer>
 <offer id="4619" group_id="4620" available="true">
 <url>https://semplery.ru/catalog/woman/4620.html?product_id=4619</url>
 <name>Свитер Миранда с платком бежевый меланж</name>
@@ -10714,23 +10942,26 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Бежевый</param>
 </offer>
-<offer id="4614" group_id="4615" available="true">
-<url>https://semplery.ru/catalog/woman/4615.html?product_id=4614</url>
-<name>Свитер Миранда с платком шоколадный меланж</name>
+<offer id="4634" group_id="4635" available="true">
+<url>https://semplery.ru/catalog/woman/4635.html?product_id=4634</url>
+<name>Свитер Миранда с платком терракотовый меланж</name>
 <vendor>SEMPLERY</vendor>
-<vendorCode>MIRANDA35</vendorCode>
+<vendorCode>MIRANDA33</vendorCode>
 <price>15600</price>
 <currencyId>RUB</currencyId>
 <categoryId>14</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/67b/1r50fqjcxen9wdgj7utk8hbc3xe456bb.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/6d7/6oabzspq5o1cygv41eol1srvqmwio2bo.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/9fe/n6iyuh59uc2ct0ffemugps7nrmrl7eof.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/d16/963qxh48pyfjpxbwxwurgzbqmaj9dwwy.JPG</picture>
+<picture>https://semplery.ru/upload/iblock/715/isp28wjs2xqne228av8wym1ve3q4lrem.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/6ea/hmr5q0oxf27gjugzhwfuzwnxtgbf1vmk.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/7b2/31ncsjgk4c6b3fevcafj171hy8z5yi30.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c19/5kplh20burquw0f39l8j3skda6027frm.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/398/o2eiff500s9qakbfh6x5n09xv7pozxjm.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/92e/jmws6m72a474n3pjtxcm0hsgw7jbit80.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/59c/gvyi9fdrkegxa1unyhudjp702ep8r2vt.jpg</picture>
 <description><![CDATA[Уютный вязаный свитер прямого свободного кроя в комплекте с объемным платком.]]></description>
 <param name="Размер">One Size</param>
 <param name="Пол">Женский</param>
-<param name="Цвет">Коричневый</param>
+<param name="Цвет">Серо-бежевый</param>
 </offer>
 <offer id="4610" group_id="4611" available="true">
 <url>https://semplery.ru/catalog/woman/4611.html?product_id=4610</url>
@@ -10741,10 +10972,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>14</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/3cc/h6tk545kfh9kj50owulymgi0vpe23hva.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/bc7/a499l0ob5ty9t9vrlgfilmdyj43l4njg.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/55c/yr5rhhuqn5mts1ug6wc8epf0kzyiex08.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/592/x86brspnl53hkgaii5p36tef300430uo.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/2b0/0g322e4mh8sy5qnhorvtq7bdxhuobxrm.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/fc5/wie5kywanohfyq95hhnxoz29288mjm9o.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/870/s84feqgzx37iwmjmys4r3hbpfkdcg89n.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/400/u6htcnltowji38849msm4fy7tdrvvtet.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/429/6nb92iutff73t28ep4eymlybunewpx0y.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/70e/xg99q6g4wqtledn7360zaxqfyxh2hiuj.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e46/icbu8t03kxe1r2h4e3a38zz15nch6ryr.jpg</picture>
 <description><![CDATA[Мягкий базовый свитер свободного прямого силуэта.]]></description>
 <param name="Размер">One Size</param>
 <param name="Пол">Женский</param>
@@ -10800,10 +11034,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>14</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/567/sn6o15vgo2gqpibic6187bszl326zq5g.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/9f7/uwner29x6a5nhg9tpguiewy73rdoy8an.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/2ca/ax1dtkzorl0kd2pnt3cinznfssbmnzka.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/d9c/chjjp9l0g9lcpe5y63t6nmayy6ucaish.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/802/k1uureq7c02pzbqdlhn5xk89g42lcg90.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/892/dvxfcz4zc01iki0oqzd40kh5r8ypz5m6.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1e2/oen92fwdwsmxm9xgh3lmirz6g13be5dd.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/f7d/rwdeqmn8pkp12tp7g4zg77b0kd4q23gc.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/918/8b63v5pby3dooaj7zyqjj15u2l1avcka.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/55f/lze67hf2ci059rdm2e11ydgih2ucxauf.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/7af/6di3fk8s6a0nxeyubk523605gh1tac8s.jpg</picture>
 <description><![CDATA[Базовый свободный бадлон для комфортных повседневных образов.]]></description>
 <param name="Размер">One Size</param>
 <param name="Пол">Женский</param>
@@ -11764,10 +12001,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/d31/81ykzpgui0tpduyktvhqyjvk4x4idatn.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/18e/yem8ni83illnmtksx3bf5fv4ha33yumz.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/b1c/i8offlgoh93wq3s025c30587x9c70pcx.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/a63/vyiqmjedllsl2wl0boz57rbo6rf0ev7i.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/4ae/0t7hqeoxord5z4pvkv509ar973j0czpb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/892/dvxfcz4zc01iki0oqzd40kh5r8ypz5m6.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/db0/0am84g9b3h2lyvlz05erof45mkkg0w16.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/71c/8sf96eq71kbpmgw5w7lstbd97eded4at.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1e2/oen92fwdwsmxm9xgh3lmirz6g13be5dd.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/648/zusrgwm9vm0ls76gj17vz0u6fvswyvcz.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/28d/sxfftxaf2u4yg8809c8c5q8xilix7vue.jpg</picture>
 <description><![CDATA[Лаконичная юбка-мини А-силуэт.]]></description>
 <param name="Размер" unit="INT">XS-S</param>
 <param name="Пол">Женский</param>
@@ -11782,10 +12022,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/d31/81ykzpgui0tpduyktvhqyjvk4x4idatn.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/18e/yem8ni83illnmtksx3bf5fv4ha33yumz.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/b1c/i8offlgoh93wq3s025c30587x9c70pcx.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/a63/vyiqmjedllsl2wl0boz57rbo6rf0ev7i.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/4ae/0t7hqeoxord5z4pvkv509ar973j0czpb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/892/dvxfcz4zc01iki0oqzd40kh5r8ypz5m6.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/db0/0am84g9b3h2lyvlz05erof45mkkg0w16.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/71c/8sf96eq71kbpmgw5w7lstbd97eded4at.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1e2/oen92fwdwsmxm9xgh3lmirz6g13be5dd.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/648/zusrgwm9vm0ls76gj17vz0u6fvswyvcz.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/28d/sxfftxaf2u4yg8809c8c5q8xilix7vue.jpg</picture>
 <description><![CDATA[Лаконичная юбка-мини А-силуэт.]]></description>
 <param name="Размер" unit="INT">M</param>
 <param name="Пол">Женский</param>
@@ -11800,10 +12043,13 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/d31/81ykzpgui0tpduyktvhqyjvk4x4idatn.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/18e/yem8ni83illnmtksx3bf5fv4ha33yumz.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/b1c/i8offlgoh93wq3s025c30587x9c70pcx.JPG</picture>
-<picture>https://semplery.ru/upload/iblock/a63/vyiqmjedllsl2wl0boz57rbo6rf0ev7i.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/4ae/0t7hqeoxord5z4pvkv509ar973j0czpb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/892/dvxfcz4zc01iki0oqzd40kh5r8ypz5m6.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/db0/0am84g9b3h2lyvlz05erof45mkkg0w16.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/71c/8sf96eq71kbpmgw5w7lstbd97eded4at.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1e2/oen92fwdwsmxm9xgh3lmirz6g13be5dd.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/648/zusrgwm9vm0ls76gj17vz0u6fvswyvcz.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/28d/sxfftxaf2u4yg8809c8c5q8xilix7vue.jpg</picture>
 <description><![CDATA[Лаконичная юбка-мини А-силуэт.]]></description>
 <param name="Размер" unit="INT">L</param>
 <param name="Пол">Женский</param>
