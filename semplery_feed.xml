@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03T04:46:20+03:00">
+<yml_catalog date="2026-12-04T03:54:17+03:00">
 <shop>
 <name>SEMPLERY</name>
 <company>SEMPLERY</company>
@@ -84,11 +84,10 @@
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/355/r95whawiislo0bq91bwxorn0yq0oev2p.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/153/g171t8iun89pqlh0hw3ma1ot0ceimaea.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/d28/5ifrr9hb1jxffg3o7u2q45gy0ztib1e5.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/ed8/kp7tte1bl1l6i3d2bs1uce8ho1dfd8cy.PNG</picture>
-<picture>https://semplery.ru/upload/iblock/8e3/bl8cxgwkdjuq1he15g131gqcd42l612h.PNG</picture>
+<picture>https://semplery.ru/upload/iblock/c52/3al0mam2yzeec1wa2m57ksvibii2zi5r.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/652/t1nslqccrywv19gnppqn24oh7fa73bzv.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/169/cgqq1vxy01cps14sab8csc4h73iya2bs.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/76e/6sxnuo3cf0xcgalb2ximnkk6dofum02q.jpg</picture>
 <description><![CDATA[Платье макси из расшитой пайетками ткани, созданное для особых случаев.]]></description>
 <param name="Размер">One Size</param>
 <param name="Пол">Женский</param>
@@ -779,6 +778,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/d8f/tzcz4o0xeob1uhdvwadbe9squ5igjjw7.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/5e5/5sx1vywm2ni170js0b3u2fzpouq4s0wx.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/308/pbmv2huqrtkku5m43jau9np5zignmnpe.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/c69/v0hzjl4jgldoewzxevzl8g3u0osqvap5.jpg</picture>
@@ -3265,6 +3265,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>12</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/794/vgy75h8c4783x8i1qghbm1ca1s370uxw.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/f81/1vflo2u374edy21vh8vq1gga93tstr2s.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/42e/se3tc18tbz1x42caphpnka9lh52s92cq.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/096/r1eox044660n7vx3ivgj0vvsa9sr9og8.jpg</picture>
@@ -3286,6 +3287,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>12</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/794/vgy75h8c4783x8i1qghbm1ca1s370uxw.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/f81/1vflo2u374edy21vh8vq1gga93tstr2s.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/42e/se3tc18tbz1x42caphpnka9lh52s92cq.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/096/r1eox044660n7vx3ivgj0vvsa9sr9og8.jpg</picture>
@@ -3353,6 +3355,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>12</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/82e/ase49hv32yv9tnbv4gqdfcueka9rx8ys.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/db1/fo5avmbq5dfr8y8wg98jw52zsleoshf6.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/357/wmqei9ox9nwsomn1pcdtus7umer9u2rz.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/6d4/rkslwv8svmxxa8xp5p1jn1gl84fp75f2.jpg</picture>
@@ -3374,6 +3377,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>12</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/82e/ase49hv32yv9tnbv4gqdfcueka9rx8ys.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/db1/fo5avmbq5dfr8y8wg98jw52zsleoshf6.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/357/wmqei9ox9nwsomn1pcdtus7umer9u2rz.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/6d4/rkslwv8svmxxa8xp5p1jn1gl84fp75f2.jpg</picture>
@@ -3395,6 +3399,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/c06/tqr8nojnwrr4ily860e5qnte9vsg2jmo.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/513/0dwzhimlmpxz51o1tie4awnqi8f5k3ka.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/c55/kdpgb7gy7ovx2bgazt7ynndkx5h3iiyk.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/ded/q2bj2s3d8h2tek4th4slfn0jrrx8lu4h.jpg</picture>
@@ -3418,6 +3423,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/c06/tqr8nojnwrr4ily860e5qnte9vsg2jmo.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/513/0dwzhimlmpxz51o1tie4awnqi8f5k3ka.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/c55/kdpgb7gy7ovx2bgazt7ynndkx5h3iiyk.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/ded/q2bj2s3d8h2tek4th4slfn0jrrx8lu4h.jpg</picture>
@@ -4091,6 +4097,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>13</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/4a8/u6d5cfjbdj4objvae0tguz7zk9xblawu.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/d93/fu89er8rdeem8ylleab0fgu3v7n7a0j0.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/9ea/40vzn4l2kb3v54v28j6sbfcyaty1afae.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/3d4/swyvjpy83yekx6d30w1du8m6g6xdavrw.jpg</picture>
@@ -4114,6 +4121,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/bcd/f4q8b2ktitsno145ccj2c86jsp1frizh.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/239/66xswgsbr2qckn78urki40rgh1glvnkw.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/6d1/651lkwmhffa71g6ew0i3i0gky6jzwjmk.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/0e1/431ydzjlq57b618a58umrm373c1mpuwh.jpg</picture>
@@ -4134,6 +4142,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/bcd/f4q8b2ktitsno145ccj2c86jsp1frizh.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/239/66xswgsbr2qckn78urki40rgh1glvnkw.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/6d1/651lkwmhffa71g6ew0i3i0gky6jzwjmk.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/0e1/431ydzjlq57b618a58umrm373c1mpuwh.jpg</picture>
@@ -4504,6 +4513,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>13</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/072/6avl7yqsr4nqg4l72i12qps34qbdq2lg.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/db2/r0psnnaqdo7wphc3wlmlty1oo3zdqxvx.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/1b2/rs720h4lk91fpbxs07q9lxktxs8f7vp5.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/afc/8plvqi3t4wj6ma66vgihgd8krugtfd1p.jpg</picture>
@@ -11932,6 +11942,26 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Черный</param>
 </offer>
+<offer id="4651" group_id="4652" available="true">
+<url>https://semplery.ru/catalog/woman/4652.html?product_id=4651</url>
+<name>Юбка Афродита серо-голубая</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>APHRODITE29</vendorCode>
+<price>17600</price>
+<currencyId>RUB</currencyId>
+<categoryId>16</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/a3c/1ycm1ilnq1f15yjp6ac8v2a0aa7w4kuc.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/498/6vxswpb0nfq43r49u3w7tqqaxl0nr8d1.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c85/lwn1f5irgjpromymor8l9hpn8ilfvtmj.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/291/j2to0yodqb42i2w7r7qgpgofexc9can7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/3a9/o3vcslbjhbh3yv2asi3emalsl3da4gmv.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/203/0ndlrhnk3885dql6xac2bd164ojg84rn.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/68c/z983r05aqqcxbl4fdxxwgowy0p46jy04.jpg</picture>
+<description><![CDATA[Яркая юбка-миди с посадкой на бедрах из полупрозрачной сетки с объемной вышивкой.]]></description>
+<param name="Размер">One Size</param>
+<param name="Пол">Женский</param>
+</offer>
 <offer id="4602" group_id="4609" available="true">
 <url>https://semplery.ru/catalog/woman/4609.html?product_id=4602</url>
 <name>Юбка Оливия молочная</name>
@@ -12211,6 +12241,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/fde/uj7myie0sc6dgkojsa5f9407kuuzn460.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/465/yh68psobjij5zf1fq1r70dfj3i3sh1ua.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/318/hdli7woeje5jn94f7q81wzky9y2p0j4f.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/e1e/64fnu0vqcfae2r5gdi5sb3kfojtl9acw.jpg</picture>
@@ -12233,6 +12264,7 @@
 <currencyId>RUB</currencyId>
 <categoryId>16</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/fde/uj7myie0sc6dgkojsa5f9407kuuzn460.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/465/yh68psobjij5zf1fq1r70dfj3i3sh1ua.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/318/hdli7woeje5jn94f7q81wzky9y2p0j4f.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/e1e/64fnu0vqcfae2r5gdi5sb3kfojtl9acw.jpg</picture>
