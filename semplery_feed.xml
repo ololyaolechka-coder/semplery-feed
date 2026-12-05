@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-04T03:54:17+03:00">
+<yml_catalog date="2026-12-05T03:21:04+03:00">
 <shop>
 <name>SEMPLERY</name>
 <company>SEMPLERY</company>
@@ -18,6 +18,73 @@
 <category id="18" parentId="1">Спорт</category>
 </categories>
 <offers>
+<offer id="4671" group_id="4673" available="true">
+<url>https://semplery.ru/catalog/woman/4673.html?product_id=4671</url>
+<name>Платье София зеленое</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>SOFIA26</vendorCode>
+<price>39600</price>
+<currencyId>RUB</currencyId>
+<categoryId>10</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/fb5/1kwsb04lda2wzac4m37k834sztn38fbs.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c07/xrwj45kaqdv3wpzr2wct32gqybdqsae1.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/8fa/u4kx0k1gbvp6wmymn0gosq60p6bz3zld.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/0ac/mz21izlqfpuzr5uzc5dhuyykxynv508j.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/749/tv61x3oeo82mngw38i3ct5gnjsb7en37.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/dae/4cznvqvxwb653gqkv6hkk54jcwmuoyc2.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/791/n7erhr9oljobrmtr3akllhbow3b72n3m.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/7b9/1fl0ianwnqwytwhiw2hh2q48pxlz11su.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c3a/n1qtztkep86hbyt68a09lys4kp5n00f3.jpg</picture>
+<description><![CDATA[Вечернее платье в пол, выполненное из фактурного объемного кружева с цветочной.]]></description>
+<param name="Размер" unit="INT">XS-S</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Зеленый</param>
+</offer>
+<offer id="4653" group_id="4655" available="true">
+<url>https://semplery.ru/catalog/woman/4655.html?product_id=4653</url>
+<name>Платье Шерил черное</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>CHERILDR0</vendorCode>
+<price>20600</price>
+<currencyId>RUB</currencyId>
+<categoryId>10</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/af0/t7dv9l3itupe8gpcthumo5613sqdgq8g.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1a7/0ivaubstyn3oozsxxpogw9676pj8b8f8.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/509/0cflasapf4zw119u0e0rmati843xt6oc.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/6d5/ux3atb544qc9zm2t95b2dgr1soeb3vge.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/96c/h9qhradhe21onfszsukes4zrum24f0tq.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/7d9/6tvm9bt8dv0k3oolnr3kvfqr86nbhlqi.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/fe5/p34je2csqezh4loi5pp5szoee2572gly.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/6ae/0nvqz51mc3ctpufddtji80y12a67san2.jpg</picture>
+<description><![CDATA[Эффектное вечернее платье-мини А-силуэта для праздничных выходов.]]></description>
+<param name="Размер" unit="INT">XS-S</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Черное</param>
+</offer>
+<offer id="4654" group_id="4655" available="true">
+<url>https://semplery.ru/catalog/woman/4655.html?product_id=4654</url>
+<name>Платье Шерил черное</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>CHERILDR0</vendorCode>
+<price>20600</price>
+<currencyId>RUB</currencyId>
+<categoryId>10</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/af0/t7dv9l3itupe8gpcthumo5613sqdgq8g.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/1a7/0ivaubstyn3oozsxxpogw9676pj8b8f8.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/509/0cflasapf4zw119u0e0rmati843xt6oc.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/6d5/ux3atb544qc9zm2t95b2dgr1soeb3vge.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/96c/h9qhradhe21onfszsukes4zrum24f0tq.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/7d9/6tvm9bt8dv0k3oolnr3kvfqr86nbhlqi.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/fe5/p34je2csqezh4loi5pp5szoee2572gly.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/6ae/0nvqz51mc3ctpufddtji80y12a67san2.jpg</picture>
+<description><![CDATA[Эффектное вечернее платье-мини А-силуэта для праздничных выходов.]]></description>
+<param name="Размер" unit="INT">M-L</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Черное</param>
+</offer>
 <offer id="4423" group_id="4424" available="true">
 <url>https://semplery.ru/catalog/woman/4424.html?product_id=4423</url>
 <name>Платье «Дорогая» розовое</name>
@@ -3214,6 +3281,240 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Бежевый</param>
 </offer>
+<offer id="4668" group_id="4670" available="true">
+<url>https://semplery.ru/catalog/woman/4670.html?product_id=4668</url>
+<name>Топ Ива бордовый</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>IVA21</vendorCode>
+<price>3800</price>
+<currencyId>RUB</currencyId>
+<categoryId>13</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/6a0/iugz7gwl69zgs3b1406rlt33c9xxempy.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/10f/p411d2lwjydbkr03txxlmxmzwynn2r1y.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/8ca/8f5ufoqu41v8nn2ldludyy18xikiwtx6.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/3df/gsvuflrwcfl6ktw2ub9lmtka6ylhtorb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/0ba/tfyyuyvkyt61g0ydvmdu8emxmt157b75.jpg</picture>
+<description><![CDATA[Базовый топ в бельевом стиле, выполненный из гладкой ткани насыщенного красного.]]></description>
+<param name="Размер" unit="INT">XS-S</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Бордовый</param>
+</offer>
+<offer id="4669" group_id="4670" available="true">
+<url>https://semplery.ru/catalog/woman/4670.html?product_id=4669</url>
+<name>Топ Ива бордовый</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>IVA21</vendorCode>
+<price>3800</price>
+<currencyId>RUB</currencyId>
+<categoryId>13</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/6a0/iugz7gwl69zgs3b1406rlt33c9xxempy.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/10f/p411d2lwjydbkr03txxlmxmzwynn2r1y.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/8ca/8f5ufoqu41v8nn2ldludyy18xikiwtx6.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/3df/gsvuflrwcfl6ktw2ub9lmtka6ylhtorb.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/0ba/tfyyuyvkyt61g0ydvmdu8emxmt157b75.jpg</picture>
+<description><![CDATA[Базовый топ в бельевом стиле, выполненный из гладкой ткани насыщенного красного.]]></description>
+<param name="Размер" unit="INT">M-L</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Бордовый</param>
+</offer>
+<offer id="4665" group_id="4667" available="true">
+<url>https://semplery.ru/catalog/woman/4667.html?product_id=4665</url>
+<name>Юбка Роми бордовая</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>ROMI21</vendorCode>
+<price>17600</price>
+<currencyId>RUB</currencyId>
+<categoryId>16</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/9ec/brmlzyktst22wfhrclgoo7wkl6ml4gcz.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c48/0hvy7y39odbkcq54iab2f7y8sj7oswgg.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/10f/p411d2lwjydbkr03txxlmxmzwynn2r1y.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/69f/y9iz2bn9wpcr480s3eh1l3sh619h2fdt.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/da2/snihusex2xxon7xj6uo0kmvg3mminy07.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/62d/akogmgabjbbwaamtmnmt8710egufuxsz.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/8ca/8f5ufoqu41v8nn2ldludyy18xikiwtx6.jpg</picture>
+<description><![CDATA[Юбка-мини прямого кроя в насыщенном алом оттенке.]]></description>
+<param name="Размер" unit="INT">XS-S</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Бордовый</param>
+</offer>
+<offer id="4666" group_id="4667" available="true">
+<url>https://semplery.ru/catalog/woman/4667.html?product_id=4666</url>
+<name>Юбка Роми бордовая</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>ROMI21</vendorCode>
+<price>17600</price>
+<currencyId>RUB</currencyId>
+<categoryId>16</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/9ec/brmlzyktst22wfhrclgoo7wkl6ml4gcz.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/c48/0hvy7y39odbkcq54iab2f7y8sj7oswgg.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/10f/p411d2lwjydbkr03txxlmxmzwynn2r1y.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/69f/y9iz2bn9wpcr480s3eh1l3sh619h2fdt.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/da2/snihusex2xxon7xj6uo0kmvg3mminy07.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/62d/akogmgabjbbwaamtmnmt8710egufuxsz.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/8ca/8f5ufoqu41v8nn2ldludyy18xikiwtx6.jpg</picture>
+<description><![CDATA[Юбка-мини прямого кроя в насыщенном алом оттенке.]]></description>
+<param name="Размер" unit="INT">M-L</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Бордовый</param>
+</offer>
+<offer id="4677" group_id="4679" available="true">
+<url>https://semplery.ru/catalog/woman/4679.html?product_id=4677</url>
+<name>Топ Шерил бежевый</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>CHERILTOP12</vendorCode>
+<price>14600</price>
+<currencyId>RUB</currencyId>
+<categoryId>13</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/974/9bfomt1fzn01twmi9awxm4bjvm2k971f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/839/rxvgjbvz73h13ugqpl1rrmwv0zty3u60.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/d10/rvnb4ty7qq7ei1zat9o5o3bs6k3m09vg.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ed4/eglyivrvef64rv9x4pmvxabmh5ral4ij.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a67/dm6ak5b4vobwpsgioganq4c3e3o0tsec.jpg</picture>
+<description><![CDATA[Эффектный удлиненный свободный топ А-силуэта.]]></description>
+<param name="Размер" unit="INT">XS-S</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Бежевый</param>
+</offer>
+<offer id="4678" group_id="4679" available="true">
+<url>https://semplery.ru/catalog/woman/4679.html?product_id=4678</url>
+<name>Топ Шерил бежевый</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>CHERILTOP12</vendorCode>
+<price>14600</price>
+<currencyId>RUB</currencyId>
+<categoryId>13</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/974/9bfomt1fzn01twmi9awxm4bjvm2k971f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/839/rxvgjbvz73h13ugqpl1rrmwv0zty3u60.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/d10/rvnb4ty7qq7ei1zat9o5o3bs6k3m09vg.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ed4/eglyivrvef64rv9x4pmvxabmh5ral4ij.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/a67/dm6ak5b4vobwpsgioganq4c3e3o0tsec.jpg</picture>
+<description><![CDATA[Эффектный удлиненный свободный топ А-силуэта.]]></description>
+<param name="Размер" unit="INT">M-L</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Бежевый</param>
+</offer>
+<offer id="4674" group_id="4676" available="true">
+<url>https://semplery.ru/catalog/woman/4676.html?product_id=4674</url>
+<name>Брюки Шерил бежевые</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>CHERILTR12</vendorCode>
+<price>18600</price>
+<currencyId>RUB</currencyId>
+<categoryId>15</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/839/rxvgjbvz73h13ugqpl1rrmwv0zty3u60.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/57d/ap9q12g01b0j8qgbkm2l1vtg9fq45275.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/8b7/lwjk04gctf0yhxuq6gfnhlimb2erghdl.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e78/1kcze6jjrdi6qxwsj0mgszbb4ofuc0z6.jpg</picture>
+<description><![CDATA[Эффектные вечерние брюк-клеш.]]></description>
+<param name="Размер" unit="INT">XS-S</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Бежевый</param>
+</offer>
+<offer id="4675" group_id="4676" available="true">
+<url>https://semplery.ru/catalog/woman/4676.html?product_id=4675</url>
+<name>Брюки Шерил бежевые</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>CHERILTR12</vendorCode>
+<price>18600</price>
+<currencyId>RUB</currencyId>
+<categoryId>15</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/839/rxvgjbvz73h13ugqpl1rrmwv0zty3u60.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/57d/ap9q12g01b0j8qgbkm2l1vtg9fq45275.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/8b7/lwjk04gctf0yhxuq6gfnhlimb2erghdl.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e78/1kcze6jjrdi6qxwsj0mgszbb4ofuc0z6.jpg</picture>
+<description><![CDATA[Эффектные вечерние брюк-клеш.]]></description>
+<param name="Размер" unit="INT">M-L</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Бежевый</param>
+</offer>
+<offer id="4659" group_id="4661" available="true">
+<url>https://semplery.ru/catalog/woman/4661.html?product_id=4659</url>
+<name>Топ Шерил черный</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>CHERILTOP0</vendorCode>
+<price>14600</price>
+<currencyId>RUB</currencyId>
+<categoryId>13</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/df0/kw30339nhpkrye8r6l19a7hqyc9mq1v7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/14d/mx183ol1a4clnssoa6wntmu83rngpewe.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e3d/2bdmbepvna0f1ipbylkmhxwqsoj33n5j.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/87a/4aseu4z84lwm1lbg2m9t7yc5bvch1w02.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/680/klumb7wht0pzh13oucfrha0hfvvvqsc8.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ed1/4gce9jiv58dwdejht2puqu3dwlqw759d.jpg</picture>
+<description><![CDATA[Эффектный удлиненный свободный топ А-силуэта.]]></description>
+<param name="Размер" unit="INT">XS-S</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Черный</param>
+</offer>
+<offer id="4660" group_id="4661" available="true">
+<url>https://semplery.ru/catalog/woman/4661.html?product_id=4660</url>
+<name>Топ Шерил черный</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>CHERILTOP0</vendorCode>
+<price>14600</price>
+<currencyId>RUB</currencyId>
+<categoryId>13</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/df0/kw30339nhpkrye8r6l19a7hqyc9mq1v7.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/14d/mx183ol1a4clnssoa6wntmu83rngpewe.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e3d/2bdmbepvna0f1ipbylkmhxwqsoj33n5j.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/87a/4aseu4z84lwm1lbg2m9t7yc5bvch1w02.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/680/klumb7wht0pzh13oucfrha0hfvvvqsc8.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/ed1/4gce9jiv58dwdejht2puqu3dwlqw759d.jpg</picture>
+<description><![CDATA[Эффектный удлиненный свободный топ А-силуэта.]]></description>
+<param name="Размер" unit="INT">M-L</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Черный</param>
+</offer>
+<offer id="4662" group_id="4664" available="true">
+<url>https://semplery.ru/catalog/woman/4664.html?product_id=4662</url>
+<name>Брюки Шерил черные</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>CHERILTR0</vendorCode>
+<price>18600</price>
+<currencyId>RUB</currencyId>
+<categoryId>15</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/192/7svh7btgdxuc5d3yfvppx0fmeakh9ox3.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/305/bop509xg3zzaj25dwcfgbt66r9pvcu1f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/14d/mx183ol1a4clnssoa6wntmu83rngpewe.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/153/e20zhs7s6u9cpd4hpvvnyex94e28r5zs.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/0e1/7ppvcezjer5ifz9qzkbyf1s0q0wb1h89.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e74/trxxp25pz05x4f12ovck0v37z07v50j7.jpg</picture>
+<description><![CDATA[Эффектные вечерние брюк-клеш.]]></description>
+<param name="Размер" unit="INT">XS-S</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Черный</param>
+</offer>
+<offer id="4663" group_id="4664" available="true">
+<url>https://semplery.ru/catalog/woman/4664.html?product_id=4663</url>
+<name>Брюки Шерил черные</name>
+<vendor>SEMPLERY</vendor>
+<vendorCode>CHERILTR0</vendorCode>
+<price>18600</price>
+<currencyId>RUB</currencyId>
+<categoryId>15</categoryId>
+<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
+<picture>https://semplery.ru/upload/iblock/192/7svh7btgdxuc5d3yfvppx0fmeakh9ox3.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/305/bop509xg3zzaj25dwcfgbt66r9pvcu1f.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/14d/mx183ol1a4clnssoa6wntmu83rngpewe.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/153/e20zhs7s6u9cpd4hpvvnyex94e28r5zs.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/0e1/7ppvcezjer5ifz9qzkbyf1s0q0wb1h89.jpg</picture>
+<picture>https://semplery.ru/upload/iblock/e74/trxxp25pz05x4f12ovck0v37z07v50j7.jpg</picture>
+<description><![CDATA[Эффектные вечерние брюк-клеш.]]></description>
+<param name="Размер" unit="INT">M-L</param>
+<param name="Пол">Женский</param>
+<param name="Цвет">Черный</param>
+</offer>
 <offer id="4641" group_id="4643" available="true">
 <url>https://semplery.ru/catalog/woman/4643.html?product_id=4641</url>
 <name>Юбка Фея крестная бежевая</name>
@@ -3414,7 +3715,7 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Розовый</param>
 </offer>
-<offer id="4626" group_id="4627" available="true">
+<offer id="4626" group_id="4627" available="false">
 <url>https://semplery.ru/catalog/woman/4627.html?product_id=4626</url>
 <name>Костюм Фея крестная розовый</name>
 <vendor>SEMPLERY</vendor>
