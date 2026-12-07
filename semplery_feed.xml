@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-06T10:33:20+03:00">
+<yml_catalog date="2026-12-07T11:43:19+03:00">
 <shop>
 <name>SEMPLERY</name>
 <company>SEMPLERY</company>
@@ -141,24 +141,6 @@
 <param name="Размер">One Size</param>
 <param name="Пол">Женский</param>
 <param name="Цвет">Бежевый</param>
-</offer>
-<offer id="4581" group_id="4585" available="true">
-<url>https://semplery.ru/catalog/woman/4585.html?product_id=4581</url>
-<name>Платье «Дорогая» белое</name>
-<vendor>SEMPLERY</vendor>
-<vendorCode>NYDR1</vendorCode>
-<price>28600</price>
-<currencyId>RUB</currencyId>
-<categoryId>10</categoryId>
-<sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
-<picture>https://semplery.ru/upload/iblock/c52/3al0mam2yzeec1wa2m57ksvibii2zi5r.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/652/t1nslqccrywv19gnppqn24oh7fa73bzv.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/169/cgqq1vxy01cps14sab8csc4h73iya2bs.jpg</picture>
-<picture>https://semplery.ru/upload/iblock/76e/6sxnuo3cf0xcgalb2ximnkk6dofum02q.jpg</picture>
-<description><![CDATA[Платье макси из расшитой пайетками ткани, созданное для особых случаев.]]></description>
-<param name="Размер">One Size</param>
-<param name="Пол">Женский</param>
-<param name="Цвет">Белый</param>
 </offer>
 <offer id="4579" group_id="4583" available="true">
 <url>https://semplery.ru/catalog/woman/4583.html?product_id=4579</url>
@@ -1225,7 +1207,8 @@
 <name>Платье Не подарок</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>NOPRESENT0</vendorCode>
-<price>20600</price>
+<price>14420</price>
+<oldprice>20600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -1245,7 +1228,8 @@
 <name>Платье Не подарок</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>NOPRESENT0</vendorCode>
-<price>20600</price>
+<price>14420</price>
+<oldprice>20600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -1265,7 +1249,8 @@
 <name>Платье Не подарок</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>NOPRESENT0</vendorCode>
-<price>20600</price>
+<price>14420</price>
+<oldprice>20600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -2070,7 +2055,8 @@
 <name>Платье Хейли красное</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>HALEY15</vendorCode>
-<price>18600</price>
+<price>13020</price>
+<oldprice>18600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -2092,7 +2078,8 @@
 <name>Платье Хейли красное</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>HALEY15</vendorCode>
-<price>18600</price>
+<price>13020</price>
+<oldprice>18600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -2114,7 +2101,8 @@
 <name>Платье Хейли красное</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>HALEY15</vendorCode>
-<price>18600</price>
+<price>13020</price>
+<oldprice>18600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -2653,7 +2641,8 @@
 <name>Платье Хейли молочное</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>HALEY2</vendorCode>
-<price>18600</price>
+<price>13020</price>
+<oldprice>18600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -2675,7 +2664,8 @@
 <name>Платье Хейли молочное</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>HALEY2</vendorCode>
-<price>18600</price>
+<price>13020</price>
+<oldprice>18600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -2697,7 +2687,8 @@
 <name>Платье Хейли молочное</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>HALEY2</vendorCode>
-<price>18600</price>
+<price>13020</price>
+<oldprice>18600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -2719,7 +2710,8 @@
 <name>Платье Хейли черное</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>HALEY0</vendorCode>
-<price>18600</price>
+<price>13020</price>
+<oldprice>18600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -2741,7 +2733,8 @@
 <name>Платье Хейли черное</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>HALEY0</vendorCode>
-<price>18600</price>
+<price>13020</price>
+<oldprice>18600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -2763,7 +2756,8 @@
 <name>Платье Хейли черное</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>HALEY0</vendorCode>
-<price>18600</price>
+<price>13020</price>
+<oldprice>18600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -10049,7 +10043,8 @@
 <name>Жакет «8 МАРТА» черный</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>8JACK0</vendorCode>
-<price>19600</price>
+<price>13720</price>
+<oldprice>19600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>12</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -10071,7 +10066,8 @@
 <name>Жакет «8 МАРТА» черный</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>8JACK0</vendorCode>
-<price>19600</price>
+<price>13720</price>
+<oldprice>19600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>12</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -10093,7 +10089,8 @@
 <name>Жакет «8 МАРТА» черный</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>8JACK0</vendorCode>
-<price>19600</price>
+<price>13720</price>
+<oldprice>19600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>12</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -10115,7 +10112,8 @@
 <name>Жакет «8 МАРТА» черный</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>8JACK0</vendorCode>
-<price>19600</price>
+<price>13720</price>
+<oldprice>19600</oldprice>
 <currencyId>RUB</currencyId>
 <categoryId>12</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
