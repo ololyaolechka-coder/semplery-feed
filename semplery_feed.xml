@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-08T13:23:45+03:00">
+<yml_catalog date="2026-12-09T15:01:41+03:00">
 <shop>
 <name>SEMPLERY</name>
 <company>SEMPLERY</company>
@@ -3330,7 +3330,7 @@
 <picture>https://semplery.ru/upload/iblock/62d/akogmgabjbbwaamtmnmt8710egufuxsz.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/8ca/8f5ufoqu41v8nn2ldludyy18xikiwtx6.jpg</picture>
 <description><![CDATA[Юбка-мини прямого кроя в насыщенном алом оттенке.]]></description>
-<param name="Размер" unit="INT">XS-S</param>
+<param name="Размер" unit="INT">S</param>
 <param name="Пол">Женский</param>
 <param name="Цвет">Бордовый</param>
 </offer>
@@ -3351,7 +3351,7 @@
 <picture>https://semplery.ru/upload/iblock/62d/akogmgabjbbwaamtmnmt8710egufuxsz.jpg</picture>
 <picture>https://semplery.ru/upload/iblock/8ca/8f5ufoqu41v8nn2ldludyy18xikiwtx6.jpg</picture>
 <description><![CDATA[Юбка-мини прямого кроя в насыщенном алом оттенке.]]></description>
-<param name="Размер" unit="INT">M-L</param>
+<param name="Размер" unit="INT">M</param>
 <param name="Пол">Женский</param>
 <param name="Цвет">Бордовый</param>
 </offer>
@@ -12241,7 +12241,7 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Черный</param>
 </offer>
-<offer id="4651" group_id="4652" available="true">
+<offer id="4651" group_id="4652" available="false">
 <url>https://semplery.ru/catalog/woman/4652.html?product_id=4651</url>
 <name>Юбка Афродита серо-голубая</name>
 <vendor>SEMPLERY</vendor>
