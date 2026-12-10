@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-09T15:01:41+03:00">
+<yml_catalog date="2026-12-10T17:02:37+03:00">
 <shop>
 <name>SEMPLERY</name>
 <company>SEMPLERY</company>
@@ -9377,7 +9377,7 @@
 <name>Костюм двойка черный</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>TWOPS0</vendorCode>
-<price>27000</price>
+<price>17000</price>
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -9399,7 +9399,7 @@
 <name>Костюм двойка черный</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>TWOPS0</vendorCode>
-<price>27000</price>
+<price>17000</price>
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -9421,7 +9421,7 @@
 <name>Костюм двойка молочный</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>TWOPS2</vendorCode>
-<price>27000</price>
+<price>17000</price>
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
@@ -9442,7 +9442,7 @@
 <name>Костюм двойка молочный</name>
 <vendor>SEMPLERY</vendor>
 <vendorCode>TWOPS2</vendorCode>
-<price>27000</price>
+<price>17000</price>
 <currencyId>RUB</currencyId>
 <categoryId>11</categoryId>
 <sales_notes>Оплата картой онлайн. Доставка СДЭК по России</sales_notes>
