@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-12T17:06:11+03:00">
+<yml_catalog date="2026-12-13T16:10:43+03:00">
 <shop>
 <name>SEMPLERY</name>
 <company>SEMPLERY</company>
@@ -578,7 +578,7 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Красный</param>
 </offer>
-<offer id="4410" group_id="4412" available="false">
+<offer id="4410" group_id="4412" available="true">
 <url>https://semplery.ru/catalog/woman/4412.html?product_id=4410</url>
 <name>Платье Эва черное</name>
 <vendor>SEMPLERY</vendor>
@@ -599,7 +599,7 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Черный</param>
 </offer>
-<offer id="4411" group_id="4412" available="false">
+<offer id="4411" group_id="4412" available="true">
 <url>https://semplery.ru/catalog/woman/4412.html?product_id=4411</url>
 <name>Платье Эва черное</name>
 <vendor>SEMPLERY</vendor>
@@ -775,11 +775,10 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Черное</param>
 </offer>
-<offer id="3951" group_id="3952" available="true">
-<url>https://semplery.ru/catalog/woman/3952.html?product_id=3951</url>
-<name>Платье «U» красное</name>
+<offer id="3952" group_id="3952" available="false">
+<url>https://semplery.ru/catalog/woman/3952.html?product_id=3952</url>
+<name>Платье U красное</name>
 <vendor>SEMPLERY</vendor>
-<vendorCode>UDR015</vendorCode>
 <price>17600</price>
 <currencyId>RUB</currencyId>
 <categoryId>10</categoryId>
@@ -792,7 +791,6 @@
 <picture>https://semplery.ru/upload/iblock/059/slws21nsi8f7f34syzkcd6nxkyor4vd8.JPG</picture>
 <picture>https://semplery.ru/upload/iblock/f56/twjrcxvmj39i0onbkav2qsmxltk168tv.JPG</picture>
 <description><![CDATA[Платье-трансформер длины миди свободного кроя.]]></description>
-<param name="Размер">One Size</param>
 <param name="Пол">Женский</param>
 <param name="Цвет">Красный</param>
 </offer>
@@ -3530,7 +3528,7 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Бежевый</param>
 </offer>
-<offer id="4642" group_id="4643" available="true">
+<offer id="4642" group_id="4643" available="false">
 <url>https://semplery.ru/catalog/woman/4643.html?product_id=4642</url>
 <name>Юбка Фея крестная бежевая</name>
 <vendor>SEMPLERY</vendor>
@@ -3573,7 +3571,7 @@
 <param name="Пол">Женский</param>
 <param name="Цвет">Бежевый</param>
 </offer>
-<offer id="4639" group_id="4640" available="true">
+<offer id="4639" group_id="4640" available="false">
 <url>https://semplery.ru/catalog/woman/4640.html?product_id=4639</url>
 <name>Бомбер Фея крестная бежевый</name>
 <vendor>SEMPLERY</vendor>
